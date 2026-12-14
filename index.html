@@ -62,7 +62,9 @@
   .services { text-align: center; margin: 0; }
   .services img { max-width: 100%; height: auto; }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
   .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
   .card .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: #eaf2ff; color: var(--blue-500); margin-bottom: 14px; }
   .card .ic svg { width: 22px; height: 22px; }
