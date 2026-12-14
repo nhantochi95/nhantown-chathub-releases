@@ -24,6 +24,13 @@ ChatHub puts Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude,
   <img src="assets/services.png" alt="Supported services" width="92%">
 </p>
 
+## Watch the video
+
+<p align="center">
+  <a href="https://nhantochi95.github.io/nhantown-chathub-releases/#video"><img src="assets/promo-thumb.jpg" alt="Watch the 37-second ChatHub video: easy, fast, private" width="88%"></a>
+</p>
+<p align="center"><sub>Click to play, or <a href="assets/promo.mp4">open the MP4</a>.</sub></p>
+
 ## See it in action
 
 <p align="center">

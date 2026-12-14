@@ -24,6 +24,13 @@ ChatHub gộp Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude
   <img src="assets/services.png" alt="Các dịch vụ hỗ trợ" width="92%">
 </p>
 
+## Xem video
+
+<p align="center">
+  <a href="https://nhantochi95.github.io/nhantown-chathub-releases/#video"><img src="assets/promo-thumb-vi.jpg" alt="Xem video ChatHub 37 giây: dễ dùng, nhanh, riêng tư" width="88%"></a>
+</p>
+<p align="center"><sub>Bấm để xem, hoặc <a href="assets/promo.mp4">mở file MP4</a>.</sub></p>
+
 ## Xem thử
 
 <p align="center">

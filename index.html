@@ -52,6 +52,8 @@
   .meta a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
   .shot { margin: 56px auto 0; max-width: 980px; border-radius: 16px 16px 0 0; overflow: hidden; box-shadow: 0 30px 80px rgba(2, 20, 80, .45); background: #fff; line-height: 0; }
   .shot img { width: 100%; height: auto; display: block; }
+  .film { max-width: 980px; margin: 0 auto; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(2, 20, 80, .18); background: #0b1020; line-height: 0; }
+  .film video { width: 100%; height: auto; display: block; }
 
   /* sections */
   section { padding: 88px 0; }
@@ -127,6 +129,14 @@
     <div class="shot"><img src="assets/demo.webp" alt="ChatHub demo: adding ChatGPT, Gemini and Claude, switching accounts and changing the language" width="900" height="577"></div>
   </div>
 </div>
+
+<section class="alt" id="video">
+  <div class="wrap">
+    <p class="eyebrow" data-t="vidEyebrow">Watch the video</p>
+    <h2 data-t="vidTitle">Easy, fast and private in 37 seconds</h2>
+    <div class="film"><video controls playsinline preload="metadata" poster="assets/promo-poster.jpg" width="1280" height="720"><source src="assets/promo.mp4" type="video/mp4"></video></div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -223,6 +233,7 @@ const T = {
     dlWin: 'Download for Windows', dlMac: 'Download for macOS', dl: 'Download', dlOtherMac: 'macOS version', dlOtherWin: 'Windows version', all: 'All downloads',
     metaReq: 'Windows 10/11 · macOS 14+ (Apple Silicon and Intel)', metaVer: 'Version {v} · released {d}',
     svcEyebrow: '30+ services built in', svcTitle: 'Your whole inbox, finally in one place',
+    vidEyebrow: 'Watch the video', vidTitle: 'Easy, fast and private in 37 seconds',
     svcSub: 'Pick from chat, AI, work, email, selling and social apps, or add any website with your own name, logo and color.',
     featEyebrow: 'Features', featTitle: 'Built for people who live in their messages', featSub: "Everything you need to keep many accounts under control, and nothing you don't.",
     f1t: 'Many accounts, no mixing', f1p: 'Add the same service several times. Every account has its own login, cookies and storage.',
@@ -251,6 +262,7 @@ const T = {
     dlWin: 'Tải cho Windows', dlMac: 'Tải cho macOS', dl: 'Tải xuống', dlOtherMac: 'Bản cho macOS', dlOtherWin: 'Bản cho Windows', all: 'Tất cả bản tải',
     metaReq: 'Windows 10/11 · macOS 14+ (chip M và Intel)', metaVer: 'Phiên bản {v} · phát hành {d}',
     svcEyebrow: 'Hơn 30 dịch vụ có sẵn', svcTitle: 'Mọi hộp thư, cuối cùng cũng về một chỗ',
+    vidEyebrow: 'Xem video', vidTitle: 'Dễ dùng, nhanh và riêng tư trong 37 giây',
     svcSub: 'Chọn từ các app chat, AI, công việc, email, bán hàng, mạng xã hội, hoặc thêm trang web bất kỳ với tên, logo và màu của riêng anh chị.',
     featEyebrow: 'Tính năng', featTitle: 'Dành cho người sống cùng tin nhắn', featSub: 'Đủ mọi thứ để quản lý nhiều tài khoản, không thừa thứ gì.',
     f1t: 'Nhiều tài khoản, không lẫn', f1p: 'Thêm một dịch vụ nhiều lần. Mỗi tài khoản có đăng nhập, cookie và dữ liệu riêng.',
