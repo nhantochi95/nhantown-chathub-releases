@@ -81,4 +81,4 @@ The source is private. This repository only holds installers and update files.
 
 ---
 
-<p align="center"><sub>Found a problem? <a href="https://github.com/nhantochi95/nhantown-chathub-releases/issues">Open an issue</a>.</sub></p>
+<p align="center"><sub>Found a problem? <a href="https://github.com/nhantochi95/nhantown-chathub-releases/issues/new/choose">Open an issue</a> · <a href="SECURITY.md">Security</a> · <a href="LICENSE.md">License</a></sub></p>

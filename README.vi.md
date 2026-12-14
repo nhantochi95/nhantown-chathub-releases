@@ -81,4 +81,4 @@ Mã nguồn để riêng tư. Repo này chỉ chứa bộ cài và tệp cập n
 
 ---
 
-<p align="center"><sub>Gặp lỗi? <a href="https://github.com/nhantochi95/nhantown-chathub-releases/issues">Tạo issue</a>.</sub></p>
+<p align="center"><sub>Gặp lỗi? <a href="https://github.com/nhantochi95/nhantown-chathub-releases/issues/new/choose">Tạo issue</a> · <a href="SECURITY.md">Bảo mật</a> · <a href="LICENSE.md">Điều khoản</a></sub></p>

@@ -1,0 +1,25 @@
+name: Feature or new service / Đề xuất tính năng, dịch vụ mới
+description: Suggest an improvement or a service to add. / Đề xuất cải tiến hoặc dịch vụ muốn thêm.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type / Loại
+      options:
+        - New service / Thêm dịch vụ
+        - New feature / Tính năng mới
+        - Improvement / Cải tiến
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? / Anh chị muốn gì?
+      description: For a new service, include its web address. / Nếu là dịch vụ mới, ghi kèm địa chỉ web.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful? / Vì sao hữu ích?

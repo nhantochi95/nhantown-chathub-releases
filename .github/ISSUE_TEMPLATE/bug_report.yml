@@ -1,0 +1,56 @@
+name: Bug report / Báo lỗi
+description: Something in ChatHub does not work as expected. / Có gì đó trong ChatHub không chạy đúng.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please do not paste passwords, messages or other private content.
+        Cảm ơn anh chị đã báo lỗi! Vui lòng không dán mật khẩu, tin nhắn hay nội dung riêng tư.
+  - type: input
+    id: version
+    attributes:
+      label: ChatHub version / Phiên bản ChatHub
+      description: Settings > Check for updates shows it, for example 0.1.0. / Cài đặt > Kiểm tra cập nhật sẽ hiện, ví dụ 0.1.0.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system / Hệ điều hành
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon / chip M)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: input
+    id: service
+    attributes:
+      label: Service / Dịch vụ
+      description: Which account is affected? / Lỗi ở tài khoản nào?
+      placeholder: "Zalo, Messenger, ChatGPT, custom site…"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / Chuyện gì xảy ra?
+      description: What did you expect, and what happened instead? / Anh chị mong đợi gì và thực tế ra sao?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Các bước gây lỗi
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Ảnh chụp màn hình
+      description: Optional. Hide any private information first. / Không bắt buộc. Che thông tin riêng tư trước khi gửi.
