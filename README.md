@@ -24,6 +24,12 @@ ChatHub puts Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude,
   <img src="assets/services.png" alt="Supported services" width="92%">
 </p>
 
+## See it in action
+
+<p align="center">
+  <img src="assets/demo.webp" alt="Adding ChatGPT, Gemini and Claude, switching accounts and changing the language" width="88%">
+</p>
+
 ## Screenshots
 
 <p align="center">

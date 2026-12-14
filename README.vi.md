@@ -24,6 +24,12 @@ ChatHub gộp Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude
   <img src="assets/services.png" alt="Các dịch vụ hỗ trợ" width="92%">
 </p>
 
+## Xem thử
+
+<p align="center">
+  <img src="assets/demo.webp" alt="Thêm ChatGPT, Gemini, Claude, chuyển tài khoản và đổi ngôn ngữ" width="88%">
+</p>
+
 ## Ảnh màn hình
 
 <p align="center">
