@@ -69,7 +69,8 @@ ChatHub gộp Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude
 
 1. Tải tệp `ChatHub_x.y.z_universal.dmg` ở [bản phát hành mới nhất](https://github.com/nhantochi95/nhantown-chathub-releases/releases/latest).
 2. Mở tệp `.dmg` và kéo **ChatHub** vào **Applications**.
-3. App chưa được Apple ký, nên lần đầu: chuột phải vào **ChatHub** > **Open** > **Open**. Trên macOS mới hơn, vào **Cài đặt hệ thống** > **Quyền riêng tư & Bảo mật** và bấm **Vẫn mở**.
+3. App chưa được Apple ký, nên lần đầu mở macOS sẽ chặn và báo **“ChatHub” Not Opened**. Bấm **Done**, vào **Cài đặt hệ thống** > **Quyền riêng tư & Bảo mật**, kéo xuống chỗ có dòng nhắc tới ChatHub, bấm **Vẫn mở** (Open Anyway) rồi nhập mật khẩu máy. Chỉ cần làm một lần. Cách chuột phải > Open không còn dùng được từ macOS 15.
+4. Nếu không thấy nút **Vẫn mở**, mở Terminal và chạy một lần: `xattr -dr com.apple.quarantine /Applications/ChatHub.app`
 
 ## Cập nhật
 

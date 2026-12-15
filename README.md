@@ -69,7 +69,8 @@ ChatHub puts Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude,
 
 1. Download `ChatHub_x.y.z_universal.dmg` from the [latest release](https://github.com/nhantochi95/nhantown-chathub-releases/releases/latest).
 2. Open the `.dmg` and drag **ChatHub** into **Applications**.
-3. The app is not signed by Apple, so the first time: right-click **ChatHub** > **Open** > **Open**. On newer macOS versions, go to **System Settings** > **Privacy & Security** and click **Open Anyway**.
+3. The app is not signed by Apple, so macOS blocks the first launch with **“ChatHub” Not Opened**. Click **Done**, open **System Settings** > **Privacy & Security**, scroll down to the message about ChatHub and click **Open Anyway**, then confirm with your password. You only do this once. Right-click > Open no longer works on macOS 15 and later.
+4. If **Open Anyway** does not appear, run this in Terminal once: `xattr -dr com.apple.quarantine /Applications/ChatHub.app`
 
 ## Updates
 
