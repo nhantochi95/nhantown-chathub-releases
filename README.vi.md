@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/nhantochi95/nhantown-chathub-releases/releases/latest"><img alt="Tải cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i-Windows%20(.msi)-0b4fd6?style=for-the-badge&logo=windows&logoColor=white"></a>
   &nbsp;
-  <a href="https://github.com/nhantochi95/nhantown-chathub-releases/releases/download/v0.1.2/ChatHub_0.1.2_universal.dmg"><img alt="Tải cho macOS" src="https://img.shields.io/badge/T%E1%BA%A3i-macOS%20(.dmg)-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/nhantochi95/nhantown-chathub-releases/releases/download/v0.1.3/ChatHub_0.1.3_universal.dmg"><img alt="Tải cho macOS" src="https://img.shields.io/badge/T%E1%BA%A3i-macOS%20(.dmg)-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 ChatHub gộp Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude, Gemini và nhiều dịch vụ khác vào một cửa sổ trên máy tính. Mỗi tài khoản chạy trong hồ sơ riêng, nên anh chị có thể đăng nhập nhiều tài khoản của cùng một dịch vụ cùng lúc. Mọi dữ liệu nằm trên máy của anh chị, không có máy chủ ChatHub nào đứng giữa.
