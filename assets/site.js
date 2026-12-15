@@ -31,6 +31,8 @@
     const vars = {
       v: release ? release.tag_name.replace(/^v/, '') : t.verUnknown,
       fv: release ? release.tag_name.replace(/^v/, '') : 'x.y.z',
+      winUrl: asset(S.assets.win) || latest,
+      macUrl: asset(S.assets.mac) || latest,
       d: release ? new Date(release.published_at).toLocaleDateString(t.locale, { year: 'numeric', month: 'long', day: 'numeric' }) : '',
       latest
     };
@@ -113,7 +115,7 @@
   });
 
   render();
-  fetch(`https://api.github.com/repos/${S.repo}/releases/latest`)
+  fetch(`https://api.github.com/repos/${S.repo}/releases/latest`, { cache: "no-cache" })
     .then(r => (r.ok ? r.json() : null))
     .then(j => { if (j && j.tag_name) { release = j; render(); } })
     .catch(() => {});

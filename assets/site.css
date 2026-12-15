@@ -182,6 +182,11 @@ p, li { text-wrap: pretty; }
 .skip:focus { left: 12px; }
 mark { background: var(--c2); color: inherit; padding: 0 .2em; }
 code { font-family: var(--mono); font-size: .86em; background: rgba(18, 18, 18, .07); border-radius: 5px; padding: .05em .35em; word-break: break-word; }
+a.file { color: inherit; text-decoration: none; white-space: nowrap; }
+a.file code { background: var(--c2); border: 1.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); padding: .1em .45em; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+a.file code::after { content: " \2193"; font-weight: 700; }
+a.file:hover code { background: var(--c1); transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--ink); }
+a.file:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
 
 /* header */
 .top { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: var(--rule); }
