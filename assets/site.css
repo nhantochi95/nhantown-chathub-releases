@@ -442,3 +442,50 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 60; pointer-event
   .film .bub, .privacy-art .bub { display: none; }
   .head { margin-bottom: 30px; }
 }
+
+/* Install: illustrated steps (simplified drawings of the real dialogs) and the post-download spotlight */
+.steps .sheet { scroll-margin-top: 96px; }
+.ill { display: flex; align-items: center; gap: 10px; margin: 12px 0 4px; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; line-height: 1.25; }
+.ill > div { flex: 1 1 0; min-width: 0; position: relative; border: var(--rule); border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); font-size: 11.5px; }
+.ill .arr { flex: none; font: 700 18px/1 var(--mono); }
+.ill i { display: block; height: 6px; border-radius: 3px; background: currentColor; opacity: .28; margin: 6px 0 0; }
+.ill i.s { width: 62%; }
+.ill b { display: block; font-weight: 700; }
+.ill .btns { display: flex; gap: 6px; margin-top: 10px; }
+.ill .b { flex: 1; text-align: center; padding: 4px 6px; border-radius: 6px; font-weight: 600; }
+.ill .hit { position: relative; outline: 2.5px solid var(--c1); outline-offset: 2px; animation: hit 1.8s ease-in-out infinite; }
+.ill em { position: absolute; top: -13px; right: -13px; width: 20px; height: 20px; display: grid; place-items: center; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--c1); color: var(--ink); font: 700 11px/1 var(--mono); font-style: normal; }
+@keyframes hit { 50% { outline-offset: 4px; outline-color: rgba(255, 126, 77, .45); } }
+/* Windows SmartScreen */
+.win-ss { background: #0c58a8; color: #fff; padding: 10px 10px 12px; }
+.win-ss b { font-size: 12.5px; font-weight: 400; }
+.win-ss u { display: inline-block; margin-top: 9px; text-decoration: underline; overflow: visible; }
+.win-ss .b { flex: none; background: #fff; color: #0c58a8; border: 1px solid #fff; }
+.win-ss .b + .b { background: transparent; color: #fff; }
+/* macOS dmg window */
+.mac-dmg { display: flex; align-items: center; justify-content: space-around; gap: 6px; background: #f3f3f5; padding: 12px 10px 10px; }
+.mac-dmg .app { display: grid; justify-items: center; gap: 4px; font-weight: 600; }
+.mac-dmg img, .mac-dmg svg { width: 44px; height: 44px; }
+.mac-dmg .drag { font: 700 22px/1 var(--mono); color: var(--c1); }
+/* macOS "Not Opened" dialog */
+.mac-dlg { background: #ececee; color: #1d1d1f; padding: 10px; text-align: center; }
+.mac-dlg .lock { display: grid; place-items: center; width: 24px; height: 24px; margin: 0 auto 6px; border-radius: 50%; background: #f5b400; color: #1d1d1f; font-weight: 800; border: 1.5px solid #1d1d1f; }
+.mac-dlg i { margin-left: auto; margin-right: auto; }
+.mac-dlg .b { background: #d9d9dd; }
+/* macOS System Settings */
+.mac-set { display: flex; background: #f6f6f8; color: #1d1d1f; overflow: visible; }
+.mac-set .mside { flex: 0 0 30%; padding: 8px 6px; border-right: 1px solid rgba(0, 0, 0, .12); background: #e8e8ec; border-radius: 9px 0 0 9px; }
+.mac-set .mside i { height: 5px; }
+.mac-set .mside i.on { height: auto; opacity: 1; background: #0a64d6; color: #fff; font-style: normal; font-size: 9.5px; padding: 3px 4px; border-radius: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mac-set .pane { flex: 1; min-width: 0; padding: 8px; display: grid; gap: 6px; align-content: start; }
+.mac-set .row { font-size: 10.5px; color: #3a3a3c; }
+.mac-set .b { justify-self: start; white-space: nowrap; padding: 3px 7px; background: #fff; border: 1px solid rgba(0, 0, 0, .2); }
+/* after a download click */
+.dl-note { margin: -4px 0 14px; padding: 10px 14px; border: var(--rule); border-radius: 12px; background: var(--c2); font-size: 15px; }
+.sheet.spot { animation: spot 1.2s ease-in-out 3; }
+@keyframes spot { 50% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 6px var(--c1); } }
+@media (max-width: 640px) {
+  .ill { flex-direction: column; align-items: stretch; }
+  .ill .arr { align-self: center; transform: rotate(90deg); }
+}
+@media (prefers-reduced-motion: reduce) { .ill .hit, .sheet.spot { animation: none; } }

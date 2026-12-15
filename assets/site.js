@@ -106,6 +106,22 @@
   addEventListener('resize', request);
   request();
 
+  // A click that downloads an installer (.msi/.dmg) lets the download run, then brings that OS's
+  // install steps into view with a "downloading" note, so the first-launch step is not missed.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-dl], a.file');
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const which = a.href.endsWith(S.assets.mac) ? 'mac' : a.href.endsWith(S.assets.win) ? 'win' : null;
+    const card = which && document.querySelector(`[data-os="${which}"]`);
+    if (!card) return;
+    setTimeout(() => {
+      card.querySelector('.dl-note')?.removeAttribute('hidden');
+      card.classList.add('in');
+      card.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+      card.classList.remove('spot'); void card.offsetWidth; card.classList.add('spot');
+    }, 250);
+  });
+
   // [data-play]: a big play button over the poster; the native controls come back once it plays.
   document.querySelectorAll('[data-play]').forEach(b => {
     const v = b.parentElement.querySelector('video');
