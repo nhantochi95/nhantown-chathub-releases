@@ -63,7 +63,46 @@
   const io = 'IntersectionObserver' in window && new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), { rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('[data-reveal]').forEach(n => io ? io.observe(n) : n.classList.add('in'));
+  document.querySelectorAll('[data-stagger]').forEach(g => [...g.children].forEach((c, i) => c.style.setProperty('--i', i)));
+  document.querySelectorAll('[data-reveal], [data-inview]').forEach(n => io ? io.observe(n) : n.classList.add('in'));
+
+  // Scroll: progress bar (--p), header lift, spin badge (--sy), parallax (--py on [data-speed]),
+  // and the service marquee speeding up / reversing with scroll velocity. One rAF per frame at most.
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement, top = document.querySelector('.top');
+  const movers = [...document.querySelectorAll('[data-speed]')];
+  const strip = document.querySelector('.marquee .row')?.getAnimations?.()[0];
+  if (strip) strip.currentTime = 48000 * 50; // far from 0 so running backwards never hits the start
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  let lastY = scrollY, lastT = performance.now(), vel = 0, ticking = false;
+  function frame(now) {
+    ticking = false;
+    const y = scrollY, h = innerHeight, max = root.scrollHeight - h;
+    root.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
+    top?.classList.toggle('scrolled', y > 8);
+    if (still) return;
+    root.style.setProperty('--sy', y.toFixed(1));
+    // parallax: read every box first, then write, so layout is computed once per frame
+    const wide = innerWidth > 640;
+    const plan = movers.map(el => {
+      if (!wide) return [el, 0];
+      const r = el.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > h + 200 || !r.width) return null;
+      const d = r.top - (+el.dataset.py || 0) + r.height / 2 - h / 2;
+      return [el, clamp(d * el.dataset.speed, -24, 24)];
+    });
+    for (const p of plan) if (p) { p[0].dataset.py = p[1].toFixed(1); p[0].style.setProperty('--py', p[0].dataset.py + 'px'); }
+    // marquee follows scroll speed (px per 60 Hz frame, so 120 Hz screens feel the same)
+    const dt = clamp(now - lastT, 4, 50); lastT = now;
+    vel += ((y - lastY) * 16.7 / dt - vel) * (1 - Math.pow(0.8, dt / 16.7)); lastY = y;
+    if (strip) strip.playbackRate = clamp(1 + vel * 0.04, -1.5, 2.8);
+    if (Math.abs(vel) > 0.05) request();
+    else if (strip) strip.playbackRate = 1;
+  }
+  const request = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
+  addEventListener('scroll', request, { passive: true });
+  addEventListener('resize', request);
+  request();
 
   // [data-play]: a big play button over the poster; the native controls come back once it plays.
   document.querySelectorAll('[data-play]').forEach(b => {

@@ -26,6 +26,7 @@
 </svg>
 
 <header class="top">
+  <div class="progress" aria-hidden="true"></div>
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/logo.png" alt="" width="30" height="30">ChatHub</a>
     <span class="label tagline" data-t="tagline">Chat / AI / Work<br>in one window</span>
@@ -64,10 +65,10 @@
         <img src="assets/demo.webp" width="900" height="577" alt="ChatHub demo: adding ChatGPT, Gemini and Claude, switching accounts and changing the language" data-t-attr="alt:demoAlt">
         <figcaption class="label"><span data-t="demoCapL">fig. 01 — adding accounts</span><span data-t="demoCapR">live demo</span></figcaption>
       </figure>
-      <img class="sticker bub float" src="assets/mascot/bub-wave.webp" width="480" height="450" alt="" aria-hidden="true">
-      <div class="burst" aria-hidden="true" data-t="burstHero">Free<br>no<br>account</div>
+      <img class="sticker bub float" data-speed="-.1" src="assets/mascot/bub-wave.webp" width="480" height="450" alt="" aria-hidden="true">
+      <div class="burst" aria-hidden="true" data-speed=".07" data-t="burstHero">Free<br>no<br>account</div>
       <div class="spin" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="58" fill="#fffdf2" stroke="#121212" stroke-width="1.5"/><text font-family="Space Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1"><textPath href="#ring" textLength="272" lengthAdjust="spacing" data-t="spinText">FREE · PRIVATE · FAST · EASY ·</textPath></text></svg>
+        <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="58" fill="#fffdf2" stroke="#121212" stroke-width="1.5"/><text font-family="Space Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1"><textPath href="#ring" textLength="266" lengthAdjust="spacing" data-t="spinText">FREE · PRIVATE · FAST · EASY ·</textPath></text></svg>
         <img src="assets/logo.png" alt="">
       </div>
     </div>
@@ -115,38 +116,38 @@
   </div>
 </div>
 
-<nav class="index" aria-label="Index" data-t-attr="aria-label:indexLabel">
-  <a class="band" href="#video" style="--c:var(--c1);--x:6%;--w:48%">
+<nav class="index" data-stagger aria-label="Index" data-t-attr="aria-label:indexLabel">
+  <a class="band" data-reveal href="#video" style="--c:var(--c1);--x:6%;--w:48%">
     <span class="shape" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg></span><span class="body" aria-hidden="true"></span>
     <span class="title"><span>01</span><span data-t="b1">Watch</span><span class="arrow" aria-hidden="true">↘</span></span>
     <span class="label note" data-t="b1n">37-second tour<br>easy · fast · private</span>
-    <img class="sticker art" src="assets/promo-poster.jpg" width="1280" height="720" alt="" aria-hidden="true" style="width:150px;left:57%;top:4px;rotate:5deg;border:1.5px solid #121212;border-radius:8px">
-    <img class="sticker art" src="assets/mascot/bub-fast.webp" width="480" height="420" alt="" aria-hidden="true" style="width:104px;left:1%;top:88px;rotate:-10deg">
+    <img class="sticker art" data-speed="-.07" src="assets/promo-poster.jpg" width="1280" height="720" alt="" aria-hidden="true" style="width:150px;left:57%;top:4px;rotate:5deg;border:1.5px solid #121212;border-radius:8px">
+    <img class="sticker art" data-speed=".08" src="assets/mascot/bub-fast.webp" width="480" height="420" alt="" aria-hidden="true" style="width:104px;left:1%;top:88px;rotate:-10deg">
   </a>
-  <a class="band right" href="#features" style="--c:var(--c2);--x:5%;--w:50%">
+  <a class="band right" data-reveal href="#features" style="--c:var(--c2);--x:5%;--w:50%">
     <span class="shape" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg></span><span class="body" aria-hidden="true"></span>
     <span class="title"><span>02</span><span data-t="b2">Features</span><span class="arrow" aria-hidden="true">↘</span></span>
     <span class="label note" data-t="b2n">Many accounts, unread badges,<br>sleep mode, any website</span>
-    <img class="sticker art" src="assets/icons/chatgpt.webp" width="96" height="96" alt="" aria-hidden="true" style="width:58px;right:118px;top:100px;rotate:-8deg;border-radius:14px">
-    <img class="sticker art" src="assets/icons/zalo.webp" width="96" height="96" alt="" aria-hidden="true" style="width:58px;right:66px;top:116px;rotate:7deg;border-radius:14px">
-    <img class="sticker art" src="assets/icons/telegram.webp" width="96" height="96" alt="" aria-hidden="true" style="width:58px;right:14px;top:98px;rotate:-3deg;border-radius:14px">
+    <img class="sticker art" src="assets/icons/chatgpt.webp" width="96" height="96" alt="" aria-hidden="true" style="width:58px;right:162px;top:100px;rotate:-8deg;border-radius:14px">
+    <img class="sticker art" src="assets/icons/zalo.webp" width="96" height="96" alt="" aria-hidden="true" style="width:58px;right:110px;top:116px;rotate:7deg;border-radius:14px">
+    <img class="sticker art" src="assets/icons/telegram.webp" width="96" height="96" alt="" aria-hidden="true" style="width:58px;right:58px;top:98px;rotate:-3deg;border-radius:14px">
   </a>
-  <a class="band" href="#install" style="--c:var(--c3);--x:9%;--w:40%">
+  <a class="band" data-reveal href="#install" style="--c:var(--c3);--x:9%;--w:40%">
     <span class="shape" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg></span><span class="body" aria-hidden="true"></span>
     <span class="title"><span>03</span><span data-t="b3">Install</span><span class="arrow" aria-hidden="true">↘</span></span>
     <span class="label note" data-t="b3n">Windows 10/11 · macOS 14+<br>up and running in a minute</span>
-    <span class="burst art" aria-hidden="true" style="width:88px;height:88px;left:33%;top:96px;background:var(--c4);rotate:-8deg;font-size:11px" data-t="burstOs">Win<br>+ Mac</span>
+    <span class="burst art" aria-hidden="true" style="width:76px;height:76px;left:34%;top:110px;--bf:var(--c4);rotate:-8deg;font-size:11px" data-t="burstOs">Win<br>+ Mac</span>
   </a>
-  <a class="band right" href="#privacy" style="--c:var(--c4);--x:6%;--w:47%">
+  <a class="band right" data-reveal href="#privacy" style="--c:var(--c4);--x:6%;--w:47%">
     <span class="shape" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg></span><span class="body" aria-hidden="true"></span>
     <span class="title"><span>04</span><span data-t="b4">Privacy</span><span class="arrow" aria-hidden="true">↘</span></span>
     <span class="label note" data-t="b4n">No server in the middle<br>no tracking, nothing stored</span>
-    <img class="sticker art" src="assets/mascot/bub-lock.webp" width="404" height="480" alt="" aria-hidden="true" style="width:108px;right:3%;top:86px;rotate:8deg">
-    <span class="burst art" aria-hidden="true" style="width:96px;height:96px;left:40%;top:112px;background:var(--c2);rotate:10deg;font-size:11px" data-t="burstPriv">No<br>server</span>
+    <img class="sticker art" data-speed="-.07" src="assets/mascot/bub-lock.webp" width="404" height="480" alt="" aria-hidden="true" style="width:108px;right:3%;top:72px;rotate:8deg">
+    <span class="burst art" aria-hidden="true" style="width:96px;height:96px;left:40%;top:112px;--bf:var(--c2);rotate:10deg;font-size:11px" data-t="burstPriv">No<br>server</span>
   </a>
 </nav>
 
-<section class="folder" id="video" style="--c:var(--c1)">
+<section data-inview class="folder" id="video" style="--c:var(--c1)">
   <div class="tab" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg><span data-t="tab1">01 / Watch</span></div>
   <div class="wrap">
     <div class="head" data-reveal>
@@ -157,19 +158,19 @@
       <video controls playsinline preload="metadata" poster="assets/promo-poster.jpg" width="1280" height="720" data-t-attr="aria-label:vidTitle"><source src="assets/promo.mp4" type="video/mp4"></video>
       <button type="button" class="play" data-play hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span data-t="play">Play · 0:37</span></button>
       <div class="cap label"><span data-t="vidCapL">ChatHub promo — 0:37</span><span>16:9 · 1080p</span></div>
-      <img class="sticker bub" src="assets/mascot/bub-idle.webp" width="480" height="478" alt="" aria-hidden="true">
+      <img class="sticker bub" data-speed="-.08" src="assets/mascot/bub-idle.webp" width="480" height="478" alt="" aria-hidden="true">
     </div>
   </div>
 </section>
 
-<section class="folder right" id="features" style="--c:var(--c2)">
+<section data-inview class="folder right" id="features" style="--c:var(--c2)">
   <div class="tab" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg><span data-t="tab2">02 / Features</span></div>
   <div class="wrap">
     <div class="head" data-reveal>
       <h2 data-t="featTitle">Built for people who live in their messages</h2>
       <p data-t="featSub">Everything you need to keep many accounts under control, and nothing you don't.</p>
     </div>
-    <div class="cards">
+    <div class="cards" data-stagger>
       <article class="sheet card" data-reveal><div class="no label"><span>F/01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></div><h3 data-t="f1t">Many accounts, no mixing</h3><p data-t="f1p">Add the same service several times. Every account has its own login, cookies and storage.</p></article>
       <article class="sheet card" data-reveal><div class="no label"><span>F/02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span></div><h3 data-t="f2t">Never miss a message</h3><p data-t="f2p">Unread badges in the sidebar and tray, plus desktop notifications that can hide the content.</p></article>
       <article class="sheet card" data-reveal><div class="no label"><span>F/03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span></div><h3 data-t="f3t">Light on memory</h3><p data-t="f3p">Background accounts use less RAM, and any account can sleep until you click it.</p></article>
@@ -177,21 +178,21 @@
       <article class="sheet card" data-reveal><div class="no label"><span>F/05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span></div><h3 data-t="f5t">Any website</h3><p data-t="f5p">Add any https:// address as an account, with your own name, uploaded logo and color.</p></article>
       <article class="sheet card" data-reveal><div class="no label"><span>F/06</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span></div><h3 data-t="f6t">Updates itself</h3><p data-t="f6p">New versions install from inside the app, and every update is signed and verified first.</p></article>
     </div>
-    <div class="shots">
-      <figure data-reveal><div class="polaroid"><span class="tape" aria-hidden="true"></span><img src="assets/screenshot-add-account.png" width="1352" height="892" loading="lazy" alt="Add account panel with chat, AI and work services" data-t-attr="alt:shotAddAlt"><figcaption class="label"><span data-t="shotAdd">fig. 02 — add any service</span><span>F/01 · F/05</span></figcaption></div></figure>
-      <figure data-reveal><div class="polaroid"><span class="tape" aria-hidden="true"></span><img src="assets/screenshot-settings.png" width="1352" height="892" loading="lazy" alt="Settings with language, notifications, memory and lock options" data-t-attr="alt:shotSetAlt"><figcaption class="label"><span data-t="shotSet">fig. 03 — settings &amp; lock</span><span>F/03 · F/04</span></figcaption></div></figure>
+    <div class="shots" data-stagger>
+      <figure data-reveal><div class="polaroid"><span class="tape" aria-hidden="true"></span><img src="assets/screenshot-add-account.png" width="1352" height="892" loading="lazy" alt="Add account panel with chat, AI and work services" data-t-attr="alt:shotAddAlt;src:shotAddSrc"><figcaption class="label"><span data-t="shotAdd">fig. 02 — add any service</span><span>F/01 · F/05</span></figcaption></div></figure>
+      <figure data-reveal><div class="polaroid"><span class="tape" aria-hidden="true"></span><img src="assets/screenshot-settings.png" width="1352" height="892" loading="lazy" alt="Settings with language, notifications, memory and lock options" data-t-attr="alt:shotSetAlt;src:shotSetSrc"><figcaption class="label"><span data-t="shotSet">fig. 03 — settings &amp; lock</span><span>F/03 · F/04</span></figcaption></div></figure>
     </div>
   </div>
 </section>
 
-<section class="folder" id="install" style="--c:var(--c3)">
+<section data-inview class="folder" id="install" style="--c:var(--c3)">
   <div class="tab" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg><span data-t="tab3">03 / Install</span></div>
   <div class="wrap">
     <div class="head" data-reveal>
       <h2 data-t="instTitle">Up and running in a minute</h2>
       <p data-t="instSub">Download, install, then sign in to each service once.</p>
     </div>
-    <div class="steps">
+    <div class="steps" data-stagger>
       <div class="sheet" data-reveal>
         <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>Windows 10 / 11</h3>
         <ol>
@@ -213,26 +214,26 @@
   </div>
 </section>
 
-<section class="folder right" id="privacy" style="--c:var(--c4)">
+<section data-inview class="folder right" id="privacy" style="--c:var(--c4)">
   <div class="tab" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg><span data-t="tab4">04 / Privacy</span></div>
   <div class="wrap">
     <div class="head" data-reveal>
       <h2 data-t="privTitle">Your messages stay between you and each service</h2>
       <p data-t="privSub">ChatHub is a window, not a middleman.</p>
     </div>
-    <div class="privacy-art"><img class="sticker bub" src="assets/mascot/bub-lock.webp" width="404" height="480" alt="" aria-hidden="true"></div>
-    <div class="privacy">
+    <div class="privacy-art"><img class="sticker bub" data-speed="-.08" src="assets/mascot/bub-lock.webp" width="404" height="480" alt="" aria-hidden="true"></div>
+    <div class="privacy" data-stagger>
       <article class="sheet" data-reveal><span class="burst" aria-hidden="true">P/01</span><h3 data-t="p1t">No ChatHub server</h3><p data-t="p1p">Chat traffic goes straight from your computer to each service. There is no ChatHub account to create.</p></article>
-      <article class="sheet" data-reveal><span class="burst" aria-hidden="true" style="background:var(--c3)">P/02</span><h3 data-t="p2t">No tracking</h3><p data-t="p2p">ChatHub sends no telemetry and does not read your conversations.</p></article>
-      <article class="sheet" data-reveal><span class="burst" aria-hidden="true" style="background:var(--c2)">P/03</span><h3 data-t="p3t">Nothing stored</h3><p data-t="p3p">Messages are never saved by ChatHub. Its settings file only holds your account list and preferences.</p></article>
+      <article class="sheet" data-reveal><span class="burst" aria-hidden="true" style="--bf:var(--c3)">P/02</span><h3 data-t="p2t">No tracking</h3><p data-t="p2p">ChatHub sends no telemetry and does not read your conversations.</p></article>
+      <article class="sheet" data-reveal><span class="burst" aria-hidden="true" style="--bf:var(--c2)">P/03</span><h3 data-t="p3t">Nothing stored</h3><p data-t="p3p">Messages are never saved by ChatHub. Its settings file only holds your account list and preferences.</p></article>
     </div>
   </div>
 </section>
 
-<section class="folder final">
+<section data-inview class="folder final">
   <div class="tab" aria-hidden="true"><svg><use href="#tab-l"/></svg><i></i><svg><use href="#tab-r"/></svg><span data-t="tab5">05 / Download</span></div>
   <div class="wrap">
-    <img class="bub float" src="assets/mascot/bub-carry-logo.webp" width="271" height="480" alt="" aria-hidden="true">
+    <img class="bub float" data-speed="-.08" src="assets/mascot/bub-carry-logo.webp" width="271" height="480" alt="" aria-hidden="true">
     <div data-reveal>
       <h2 data-t="finalTitle">Ready to clean up your taskbar?</h2>
       <p data-t="finalSub">Free for Windows and macOS.</p>
@@ -289,6 +290,7 @@ window.SITE = {
       f6t: 'Updates itself', f6p: 'New versions install from inside the app, and every update is signed and verified first.',
       shotAdd: 'fig. 02 — add any service', shotSet: 'fig. 03 — settings &amp; lock',
       shotAddAlt: 'Add account panel with chat, AI and work services', shotSetAlt: 'Settings with language, notifications, memory and lock options',
+      shotAddSrc: 'assets/screenshot-add-account.png', shotSetSrc: 'assets/screenshot-settings.png',
       instTitle: 'Up and running in a minute', instSub: 'Download, install, then sign in to each service once.', soon: 'Coming soon',
       w1: 'Download <code>ChatHub_{fv}_x64_en-US.msi</code>.', w2: 'Open it and follow the installer.', w3: 'If SmartScreen warns you, click <b>More info</b> → <b>Run anyway</b>.',
       m1: 'Download <code>ChatHub_{fv}_universal.dmg</code> (Apple Silicon and Intel).', m2: 'Open it and drag <b>ChatHub</b> into <b>Applications</b>.',
@@ -330,6 +332,7 @@ window.SITE = {
       f6t: 'Tự cập nhật', f6p: 'Bản mới cài ngay trong app, mỗi bản cập nhật đều được ký và kiểm tra trước.',
       shotAdd: 'hình 02 — thêm dịch vụ bất kỳ', shotSet: 'hình 03 — cài đặt &amp; khóa',
       shotAddAlt: 'Bảng thêm tài khoản với các dịch vụ chat, AI và công việc', shotSetAlt: 'Cài đặt ngôn ngữ, thông báo, bộ nhớ và khóa',
+      shotAddSrc: 'assets/screenshot-add-account-vi.png', shotSetSrc: 'assets/screenshot-settings-vi.png',
       instTitle: 'Dùng được ngay trong một phút', instSub: 'Tải về, cài đặt, rồi đăng nhập từng dịch vụ một lần.', soon: 'Sắp có',
       w1: 'Tải tệp <code>ChatHub_{fv}_x64_en-US.msi</code>.', w2: 'Mở tệp và làm theo trình cài đặt.', w3: 'Nếu SmartScreen cảnh báo, bấm <b>More info</b> → <b>Run anyway</b>.',
       m1: 'Tải tệp <code>ChatHub_{fv}_universal.dmg</code> (chip M và Intel).', m2: 'Mở tệp và kéo <b>ChatHub</b> vào <b>Applications</b>.',
