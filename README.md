@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/nhantochi95/nhantown-chathub-releases/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows%20(.msi)-0b4fd6?style=for-the-badge&logo=windows&logoColor=white"></a>
   &nbsp;
-  <a href="https://github.com/nhantochi95/nhantown-chathub-releases/releases/download/v0.2.1/ChatHub_0.2.1_universal.dmg"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS%20(.dmg)-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/nhantochi95/nhantown-chathub-releases/releases/download/v0.2.2/ChatHub_0.2.2_universal.dmg"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS%20(.dmg)-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 ChatHub puts Zalo, Messenger, Telegram, WhatsApp, Gmail, Slack, ChatGPT, Claude, Gemini and more into one desktop window. Each account runs in its own isolated profile, so you can keep several accounts of the same service signed in at once. Everything stays on your computer: there is no ChatHub server in the middle.
